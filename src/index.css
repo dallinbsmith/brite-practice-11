@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+.section-container { 
+  @apply flex flex-col p-3;
+}
+
+.section-container h3 {
+  @apply text-2xl font-bold text-red-800;
+}
+
+.section-container ul {
+  @apply list-none p-1 m-0;
+}
+
+.section-container li {
+  @apply list-none p-0 m-0;
+}
+
+.section-container li a {
+  @apply text-gray-500 hover:text-blue-700;
+}
+
+.section-title {
+  @apply text-left text-sm text-gray-500 hover:text-blue-700 cursor-pointer;
+}
+
+.progress-section {
+  @apply flex flex-col p-3 bottom-0;
+}
+
+.panel-title {
+  @apply text-2xl font-bold text-red-800;
+}
+
+.company-logo {
+  @apply w-10 h-10;
+}
+
+.progress-indicator {
+  @apply flex flex-col p-3 bottom-0;
+}
+
+.progress-indicator p {
+  @apply text-sm text-gray-500;
+}
+
+.progress-indicator progress {
+  @apply w-full h-2;
+}
+
+.page-link.current-page {
+  @apply text-blue-500;
+}
+
+.page-link.viewed-page {
+  @apply text-green-500;
+}
